@@ -1,0 +1,8 @@
+com\crm\common\cache\RedisCache.class
+com\crm\common\config\CorsConfig.class
+com\crm\AdminApiApplication.class
+com\crm\common\constant\Constant.class
+com\crm\common\config\MybatisPlusConfig.class
+com\crm\common\config\RedisConfig$FastJsonRedisSerializer.class
+com\crm\common\cache\RedisKeys.class
+com\crm\common\config\RedisConfig.class
